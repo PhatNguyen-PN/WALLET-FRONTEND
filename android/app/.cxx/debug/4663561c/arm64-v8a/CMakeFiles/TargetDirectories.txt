@@ -1,0 +1,2 @@
+C:/Dev/VaultPay_NFC_Full_Source/frontend/android/app/.cxx/debug/4663561c/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Dev/VaultPay_NFC_Full_Source/frontend/android/app/.cxx/debug/4663561c/arm64-v8a/CMakeFiles/rebuild_cache.dir
