@@ -1,0 +1,2 @@
+/Users/mac/VaultPay_NFC_Full_Source/frontend/android/app/.cxx/debug/6833a1d5/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/mac/VaultPay_NFC_Full_Source/frontend/android/app/.cxx/debug/6833a1d5/armeabi-v7a/CMakeFiles/rebuild_cache.dir
